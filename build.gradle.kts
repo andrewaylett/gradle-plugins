@@ -34,7 +34,7 @@ dependencies {
   implementation("com.google.guava:guava:33.7.1-jre")
   implementation(gradleApi())
 
-  testImplementation("com.fasterxml.jackson.core:jackson-core:2.22.2")
+  testImplementation("com.fasterxml.jackson.core:jackson-core:2.22.3")
   testImplementation("com.fasterxml.jackson.core:jackson-databind")
   testImplementation("org.jetbrains.kotlin:kotlin-gradle-plugin")
 }
