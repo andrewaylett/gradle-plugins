@@ -78,6 +78,6 @@ jobs:
     steps:
     - name: Check out
       uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-    - uses: andrewaylett/pre-commit-action@94faee61eb391e9cdce3358d6326d68ce4ee8161 # v4
+    - uses: andrewaylett/pre-commit-action@7d02329f0e7d91e93066951742cbbf0cb6e77f01 # v4
       with:
         extra_args: '--all-files --hook-stage pre-merge-commit'
