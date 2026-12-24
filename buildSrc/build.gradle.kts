@@ -66,7 +66,7 @@ dependencies {
   implementation("com.google.guava:guava:33.7.2-jre")
   implementation("org.jmailen.kotlinter:org.jmailen.kotlinter.gradle.plugin:5.7.1")
   implementation("org.gradle.kotlin:gradle-kotlin-dsl-plugins:$expectedKotlinDslPluginsVersion")
-  implementation("org.pitest:pitest:1.25.5")
+  implementation("org.pitest:pitest:1.31.0")
   implementation("com.groupcdg.gradle:common:1.0.7")
   implementation("info.solidsoft.gradle.pitest:gradle-pitest-plugin:1.19.0")
   implementation("com.arcmutate.github:com.arcmutate.github.gradle.plugin:2.3.3")
