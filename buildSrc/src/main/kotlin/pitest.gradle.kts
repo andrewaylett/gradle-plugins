@@ -32,7 +32,7 @@ dependencies {
   pitest("com.arcmutate:base:1.7.2")
   pitest("com.arcmutate:pitest-accelerator-junit5:1.2.3")
   pitest("com.arcmutate:pitest-git-plugin:2.3.4")
-  pitest("com.arcmutate:pitest-kotlin-plugin:1.5.1")
+  pitest("com.arcmutate:pitest-kotlin-plugin:1.5.2")
 }
 
 val isCI = providers.environmentVariable("CI").isPresent
