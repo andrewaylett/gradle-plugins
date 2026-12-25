@@ -25,7 +25,7 @@ plugins {
   `java-library`
   `java-gradle-plugin`
   `kotlin-dsl`
-  id("org.jmailen.kotlinter") version "5.5.0"
+  id("org.jmailen.kotlinter") version "5.7.1"
   idea
 }
 
