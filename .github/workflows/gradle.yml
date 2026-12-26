@@ -6,20 +6,23 @@ on:
   pull_request:
 
 permissions:
-  contents: write
-  checks: write
-  packages: write
+  contents: read
 
 jobs:
   build:
     name: Build
     runs-on: ubuntu-latest
+    permissions:
+      contents: write # to submit the dependency graph
+      checks: write # to publish the test report
+      packages: write # to publish snapshots
 
     steps:
     - name: Check out
       uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
       with:
         fetch-depth: 0 # so we can work out our version correctly
+        persist-credentials: false
 
     # A push will be from Renovate, so I can agree to the terms.
     - name: Setup Gradle
@@ -78,6 +81,8 @@ jobs:
     steps:
     - name: Check out
       uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      with:
+        persist-credentials: false
     - uses: andrewaylett/pre-commit-action@d5206708b5c52733fd0a7e8c4080f3ee9a460982 # v4
       with:
         extra_args: '--all-files --hook-stage pre-merge-commit'
