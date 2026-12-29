@@ -25,7 +25,7 @@ plugins {
   `java-library`
   `java-gradle-plugin`
   `kotlin-dsl`
-  id("org.jmailen.kotlinter") version "5.7.1"
+  id("org.jmailen.kotlinter") version "6.0.0"
   idea
 }
 
@@ -64,7 +64,7 @@ dependencies {
   implementation("org.jetbrains.kotlin:kotlin-gradle-plugin-api")
   implementation("org.jetbrains.dokka:dokka-gradle-plugin:2.3.1")
   implementation("com.google.guava:guava:33.7.2-jre")
-  implementation("org.jmailen.kotlinter:org.jmailen.kotlinter.gradle.plugin:5.7.1")
+  implementation("org.jmailen.kotlinter:org.jmailen.kotlinter.gradle.plugin:6.0.0")
   implementation("org.gradle.kotlin:gradle-kotlin-dsl-plugins:$expectedKotlinDslPluginsVersion")
   implementation("org.pitest:pitest:1.31.0")
   implementation("com.groupcdg.gradle:common:1.0.7")
@@ -73,7 +73,7 @@ dependencies {
 
   internalDeps("org.junit.jupiter:junit-jupiter:6.1.3")
   internalDeps("org.pitest:pitest-junit5-plugin:1.2.3")
-  internalDeps("com.pinterest.ktlint:ktlint-rule-engine:1.8.0")
+  internalDeps("io.github.ktlint.core:ktlint-rule-engine:2.0.0")
 
   constraints {
     implementation("net.minidev:json-smart:2.6.0") {
@@ -187,7 +187,7 @@ kotlinter {
     internalDeps
       .get()
       .dependencies
-      .find { it.group == "com.pinterest.ktlint" }!!
+      .find { it.group == "io.github.ktlint.core" }!!
       .version!!
 }
 
